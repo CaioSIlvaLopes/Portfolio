@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trajetória, formação em Sistemas de Informação na Unilasalle-RJ, experiência profissional e habilidades técnicas de Caio Silva Lopes.">
+  <title>Sobre &amp; Qualificações — Caio Silva Lopes</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <!-- Header Sticky (Tema Claro — Creme Editorial) -->
+  <header class="site-header site-header--light" data-header>
+    <div class="container site-header__inner">
+      <a class="site-header__brand" href="index.html">
+        <span class="site-header__brand-mark" aria-hidden="true">✦</span>
+        <span>Caio Lopes</span>
+      </a>
+
+      <button
+        class="site-header__toggle"
+        type="button"
+        aria-label="Abrir menu de navegação"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        data-nav-toggle
+      >
+        <span class="site-header__toggle-bar" aria-hidden="true"></span>
+        <span class="site-header__toggle-bar" aria-hidden="true"></span>
+        <span class="site-header__toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegação principal" data-nav>
+        <ul class="site-nav__list">
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="index.html">Início</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="sobre.html">Sobre</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="projetos.html">Projetos</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="contato.html">Contato</a>
+          </li>
+        </ul>
+        <a class="btn btn--primary btn--sm site-nav__cta" href="contato.html">Fale comigo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- Bloco de Apresentação + Foto com Card Escuro de Contato Rápido -->
+    <section class="about-hero" aria-labelledby="sobre-titulo">
+      <div class="container about-hero__grid">
+        <div class="reveal reveal--left">
+          <p class="section-heading__eyebrow">
+            <span class="sparkle sparkle--terracotta sparkle--sm sparkle--static" aria-hidden="true">✦</span>
+            <span>Sobre &amp; Qualificações</span>
+          </p>
+          <h1 class="about-hero__title" id="sobre-titulo">Olá,<br>eu sou o Caio!</h1>
+          <p class="about-hero__lead">
+            Estudante de Sistemas de Informação na Unilasalle-RJ e desenvolvedor focado em aplicações web, automações inteligentes, sites institucionais e e-commerce.
+          </p>
+          <p class="about-hero__text">
+            Trabalho de ponta a ponta — da arquitetura de banco de dados e deploy em VPS Linux até o design de interfaces responsivas.
+          </p>
+
+          <div class="about-hero__actions">
+            <a
+              class="btn btn--terracotta btn--lg"
+              href="assets/docs/curriculo.pdf"
+              download="Curriculo-Caio-Silva-Lopes.pdf"
+            >
+              <span aria-hidden="true">↓</span>
+              <span>Baixar Currículo (PDF)</span>
+            </a>
+            <a class="btn btn--outline btn--lg" href="projetos.html">Ver projetos</a>
+          </div>
+        </div>
+
+        <div class="about-hero__media reveal reveal--right">
+          <span class="tag tag--mustard about-hero__badge about-hero__badge--left">Full-Stack &amp; IA</span>
+          <span class="tag tag--mustard about-hero__badge about-hero__badge--right">Rio de Janeiro, BR</span>
+
+          <div class="about-hero__frame">
+            <img
+              class="about-hero__img"
+              src="assets/img/perfil-sobre.svg"
+              alt="Foto editorial de perfil de Caio Silva Lopes"
+              width="560"
+              height="640"
+            >
+          </div>
+
+          <!-- Card Escuro de Contato Rápido sobreposto à foto -->
+          <aside class="contact-card" aria-label="Contato rápido">
+            <h2 class="contact-card__title">Contato</h2>
+            <ul class="contact-card__list">
+              <li class="contact-card__item">
+                <span class="contact-card__icon" aria-hidden="true">⌖</span>
+                <span>Rio de Janeiro, Brasil</span>
+              </li>
+              <li class="contact-card__item">
+                <span class="contact-card__icon" aria-hidden="true">✉</span>
+                <a class="contact-card__link" href="mailto:[COLAR_SEU_EMAIL_AQUI]">[COLAR_SEU_EMAIL_AQUI]</a>
+              </li>
+              <li class="contact-card__item">
+                <span class="contact-card__icon" aria-hidden="true">↗</span>
+                <a class="contact-card__link" href="https://github.com/CaioSIlvaLopes" target="_blank" rel="noopener noreferrer">github.com/CaioSIlvaLopes</a>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faixa Verde-Musgo com fundo RESUME em outline: Formação e Habilidades Técnicas -->
+    <section class="resume-band" aria-labelledby="formacao-titulo">
+      <div class="resume-band__outline-stack" aria-hidden="true">
+        <span class="outline-text outline-text--subtle resume-band__outline-line">RESUME</span>
+        <span class="outline-text outline-text--subtle resume-band__outline-line">RESUME</span>
+        <span class="outline-text outline-text--subtle resume-band__outline-line">RESUME</span>
+      </div>
+
+      <div class="container resume-band__grid">
+        <!-- Coluna 1: Formação Acadêmica -->
+        <div class="reveal">
+          <h2 class="resume-band__heading" id="formacao-titulo">Formação Acadêmica</h2>
+          <ol class="timeline">
+            <li class="timeline__item">
+              <span class="sparkle sparkle--terracotta sparkle--static timeline__marker" aria-hidden="true">✦</span>
+              <span class="timeline__period">2024 — Atual</span>
+              <h3 class="timeline__role">Graduação em Sistemas de Informação</h3>
+              <p class="timeline__org">
+                Centro Universitário La Salle (Unilasalle-RJ, Niterói) — Foco em Engenharia de Software, Análise de Dados com Python, Modelagem de Banco de Dados (Oracle APEX / SQL) e Testes Automatizados (Cypress).
+              </p>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Coluna 2: Habilidades Técnicas em Grupos de Pílulas -->
+        <div class="skills-panel reveal reveal--delay-1">
+          <h2 class="resume-band__heading">Habilidades Técnicas</h2>
+
+          <div class="skills-panel__groups">
+            <div>
+              <h3 class="skills-panel__subheading">Front-end &amp; Mobile</h3>
+              <ul class="skills-panel__tags" aria-label="Habilidades de Front-end e Mobile">
+                <li><span class="tag">HTML5</span></li>
+                <li><span class="tag">CSS3 (BEM &amp; Design Tokens)</span></li>
+                <li><span class="tag">JavaScript ES6+</span></li>
+                <li><span class="tag">React Native (Expo)</span></li>
+                <li><span class="tag">UI/UX Responsivo</span></li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 class="skills-panel__subheading">Back-end &amp; Dados</h3>
+              <ul class="skills-panel__tags" aria-label="Habilidades de Back-end e Dados">
+                <li><span class="tag">Python</span></li>
+                <li><span class="tag">Django</span></li>
+                <li><span class="tag">Spring Boot (Java)</span></li>
+                <li><span class="tag">PostgreSQL</span></li>
+                <li><span class="tag">SQLAlchemy</span></li>
+                <li><span class="tag">Pandas</span></li>
+                <li><span class="tag">Streamlit</span></li>
+                <li><span class="tag">Redis &amp; Celery</span></li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 class="skills-panel__subheading">Automação, IA &amp; Infra</h3>
+              <ul class="skills-panel__tags" aria-label="Habilidades de Automação, IA e Infraestrutura">
+                <li><span class="tag">Evolution API v2 (WhatsApp)</span></li>
+                <li><span class="tag">Gemini API</span></li>
+                <li><span class="tag">Ubuntu Linux VPS</span></li>
+                <li><span class="tag">Nginx</span></li>
+                <li><span class="tag">Gunicorn</span></li>
+                <li><span class="tag">Git &amp; GitHub Pages</span></li>
+                <li><span class="tag">Cypress (E2E)</span></li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 class="skills-panel__subheading">Corporativo &amp; Digital</h3>
+              <ul class="skills-panel__tags" aria-label="Habilidades Corporativas e Marketing Digital">
+                <li><span class="tag">Microsoft SharePoint Online</span></li>
+                <li><span class="tag">Power Apps</span></li>
+                <li><span class="tag">Meta Ads &amp; Google Ads</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bloco Mostarda Sobreposto (Experiência) + Idiomas + Atividades & Interesses -->
+    <section class="career-lower" aria-labelledby="experiencia-titulo">
+      <div class="container">
+        <div class="career-lower__grid">
+          <!-- Bloco Mostarda Invadindo a Faixa Superior -->
+          <article class="experience-card reveal">
+            <h2 class="experience-card__title" id="experiencia-titulo">Experiência Profissional</h2>
+
+            <ol class="timeline timeline--dark">
+              <li class="timeline__item">
+                <span class="sparkle sparkle--white sparkle--static timeline__marker" aria-hidden="true">✦</span>
+                <span class="timeline__period">WSA Creative</span>
+                <h3 class="timeline__role">Fundador &amp; Desenvolvedor Web</h3>
+                <p class="timeline__org">
+                  Criação de sites institucionais, landing pages de alta conversão, identidades visuais e gestão de tráfego pago para clientes.
+                </p>
+              </li>
+              <li class="timeline__item">
+                <span class="sparkle sparkle--white sparkle--static timeline__marker" aria-hidden="true">✦</span>
+                <span class="timeline__period">Sistemas &amp; Automação</span>
+                <h3 class="timeline__role">Desenvolvedor de Sistemas &amp; Automação</h3>
+                <p class="timeline__org">
+                  Desenvolvimento de plataformas SaaS em Django/PostgreSQL, integrações de WhatsApp com IA para abertura de chamados e customização de ambientes corporativos em Microsoft SharePoint Online e Power Apps.
+                </p>
+              </li>
+              <li class="timeline__item">
+                <span class="sparkle sparkle--white sparkle--static timeline__marker" aria-hidden="true">✦</span>
+                <span class="timeline__period">E-commerce &amp; Performance</span>
+                <h3 class="timeline__role">Gestão de E-commerce &amp; Performance</h3>
+                <p class="timeline__org">
+                  Operação e otimização de lojas no Mercado Livre e Shopee, criação de calculadoras de precificação/margem e automação de criativos com IA generativa.
+                </p>
+              </li>
+            </ol>
+
+            <ul class="experience-card__soft-skills" aria-label="Soft skills">
+              <li><span class="tag">#ArquiteturaLimpa</span></li>
+              <li><span class="tag">#ResoluçãoDeProblemas</span></li>
+              <li><span class="tag">#VisãoDeNegócio</span></li>
+              <li><span class="tag">#Autonomia</span></li>
+              <li><span class="tag">#FocoEmPerformance</span></li>
+            </ul>
+          </article>
+
+          <!-- Coluna Direita: Idiomas + Resumo de Atuação -->
+          <div class="career-lower__aside reveal reveal--delay-1">
+            <div class="info-block">
+              <h2 class="info-block__title">Idiomas</h2>
+              <div class="languages-grid">
+                <div class="languages-grid__item">
+                  <p class="languages-grid__name">Português</p>
+                  <p class="languages-grid__level">Nativo</p>
+                </div>
+                <div class="languages-grid__item">
+                  <p class="languages-grid__name">Inglês</p>
+                  <p class="languages-grid__level">Técnico / Intermediário</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="info-block">
+              <h2 class="info-block__title">Princípios de Trabalho</h2>
+              <p class="about-hero__text">
+                Acredito na união entre engenharia sólida e visão prática de negócio — construindo desde sistemas robustos em Django e Linux até interfaces leves que geram conversão e clareza para o usuário final.
+              </p>
+              <a class="btn btn--dark" href="contato.html">Vamos conversar sobre seu projeto →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Seção Inferior: Atividades & Interesses -->
+        <div class="extras-grid">
+          <div class="reveal">
+            <h2 class="info-block__title">Atividades &amp; Projetos Acadêmicos</h2>
+            <ol class="timeline timeline--dark">
+              <li class="timeline__item">
+                <span class="sparkle sparkle--terracotta sparkle--static timeline__marker" aria-hidden="true">✦</span>
+                <span class="timeline__period">Unilasalle-RJ</span>
+                <h3 class="timeline__role">Projetos de Análise de Dados &amp; Engenharia de Software</h3>
+                <p class="timeline__org">
+                  Desenvolvimento de pipelines ETL com Python, SQLAlchemy, Streamlit, Plotly e automação de testes E2E com Cypress.
+                </p>
+              </li>
+              <li class="timeline__item">
+                <span class="sparkle sparkle--terracotta sparkle--static timeline__marker" aria-hidden="true">✦</span>
+                <span class="timeline__period">GitHub &amp; Web</span>
+                <h3 class="timeline__role">Ferramentas Web &amp; Templates Abertos</h3>
+                <p class="timeline__org">
+                  Publicação de soluções browser-based e templates modulares em HTML5/CSS3/ES6+ prontos para deploy no GitHub Pages.
+                </p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="reveal reveal--delay-1">
+            <h2 class="info-block__title">Interesses &amp; Hobbies</h2>
+            <ul class="interests-grid">
+              <li class="interests-grid__item">
+                <span class="interests-grid__icon" aria-hidden="true">◈</span>
+                <span class="interests-grid__label">Jogos Indie (Godot / GDScript)</span>
+              </li>
+              <li class="interests-grid__item">
+                <span class="interests-grid__icon" aria-hidden="true">▶</span>
+                <span class="interests-grid__label">Cinema</span>
+              </li>
+              <li class="interests-grid__item">
+                <span class="interests-grid__icon" aria-hidden="true">✦</span>
+                <span class="interests-grid__label">Tecnologia &amp; IA Generativa</span>
+              </li>
+              <li class="interests-grid__item">
+                <span class="interests-grid__icon" aria-hidden="true">{ }</span>
+                <span class="interests-grid__label">Arquitetura Web &amp; Linux</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Padronizado -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a class="site-footer__brand" href="index.html">
+            <span class="site-header__brand-mark" aria-hidden="true">✦</span>
+            <span>Caio Silva Lopes</span>
+          </a>
+          <p class="site-footer__tagline">
+            Desenvolvedor Full-Stack no Rio de Janeiro, criando sistemas web, automações com IA e interfaces editoriais de alta performance.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Navegação</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="index.html">Início</a></li>
+            <li><a class="site-footer__link" href="sobre.html">Sobre &amp; Qualificações</a></li>
+            <li><a class="site-footer__link" href="projetos.html">Projetos, Templates &amp; Designs</a></li>
+            <li><a class="site-footer__link" href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Canais Diretos</h2>
+          <ul class="site-footer__list">
+            <li>
+              <a class="site-footer__link" href="https://github.com/CaioSIlvaLopes" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </li>
+            <li>
+              <a class="site-footer__link" href="[COLAR_SEU_LINKEDIN_AQUI]" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </li>
+            <li>
+              <a class="site-footer__link" href="mailto:[COLAR_SEU_EMAIL_AQUI]">[COLAR_SEU_EMAIL_AQUI]</a>
+            </li>
+            <li>
+              <a class="site-footer__link" href="assets/docs/curriculo.pdf" download="Curriculo-Caio-Silva-Lopes.pdf">Baixar Currículo (PDF)</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© <span data-current-year>2026</span> Caio Silva Lopes — Rio de Janeiro, Brasil. Todos os direitos reservados.</p>
+        <p>Feito com HTML5 Semântico, CSS3 BEM e JavaScript Vanilla.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

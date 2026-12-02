@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 640" role="img" aria-label="Retrato editorial de perfil de Caio Silva Lopes">
+  <defs>
+    <linearGradient id="forestCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#354f3c"/>
+      <stop offset="100%" stop-color="#223327"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="640" fill="url(#forestCard)"/>
+  <!-- Cream circular backdrop behind portrait (signature editorial composition) -->
+  <circle cx="280" cy="270" r="175" fill="#f4efe6"/>
+  <!-- Stylized portrait -->
+  <g transform="translate(-20, 10)">
+    <path d="M125 630 C142 468, 200 412, 300 412 C400 412, 460 468, 480 630 Z" fill="#141414"/>
+    <path d="M254 414 L300 498 L346 414" fill="none" stroke="#f2a922" stroke-width="4"/>
+    <rect x="270" y="344" width="60" height="80" rx="24" fill="#d9a17c"/>
+    <ellipse cx="300" cy="264" rx="84" ry="104" fill="#e5b18c"/>
+    <path d="M214 252 C210 174, 252 136, 308 140 C360 144, 388 180, 384 250 C374 214, 348 196, 312 196 C270 196, 232 214, 214 252 Z" fill="#141414"/>
+    <g stroke="#141414" stroke-width="4.5" fill="#f4efe6" fill-opacity="0.22">
+      <rect x="236" y="250" width="52" height="34" rx="10"/>
+      <rect x="312" y="250" width="52" height="34" rx="10"/>
+      <line x1="288" y1="266" x2="312" y2="266"/>
+    </g>
+    <circle cx="262" cy="267" r="4" fill="#141414"/>
+    <circle cx="338" cy="267" r="4" fill="#141414"/>
+    <path d="M280 322 Q300 336 322 322" fill="none" stroke="#141414" stroke-width="3.8" stroke-linecap="round"/>
+  </g>
+  <!-- Decorative sparkle -->
+  <path d="M475 76 Q475 104 503 104 Q475 104 475 132 Q475 104 447 104 Q475 104 475 76 Z" fill="#f2a922"/>
+</svg>

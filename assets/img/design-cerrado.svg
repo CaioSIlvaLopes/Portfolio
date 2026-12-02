@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" role="img" aria-label="Preview do design Identidade Visual Café Cerrado">
+  <rect width="800" height="540" fill="#f4efe6"/>
+  <!-- Color swatches strip -->
+  <rect x="56" y="48" width="156" height="444" rx="14" fill="#2d4233"/>
+  <circle cx="134" cy="146" r="46" fill="#f2a922"/>
+  <path d="M134 114 Q134 146 166 146 Q134 146 134 178 Q134 146 102 146 Q134 146 134 114 Z" fill="#2d4233"/>
+  <text x="82" y="250" font-family="Georgia, serif" font-weight="900" font-size="24" fill="#f4efe6">CAFÉ</text>
+  <text x="82" y="280" font-family="Georgia, serif" font-weight="900" font-size="22" fill="#f2a922">CERRADO</text>
+  <rect x="82" y="394" width="104" height="24" rx="12" fill="#d95d39"/>
+  <rect x="82" y="430" width="104" height="24" rx="12" fill="#f4efe6" opacity="0.2"/>
+  <!-- Packaging mockup -->
+  <rect x="242" y="48" width="502" height="262" rx="14" fill="#141414"/>
+  <text x="276" y="114" font-family="sans-serif" font-size="12" letter-spacing="4" fill="#f2a922">BRANDING &amp; EMBALAGEM</text>
+  <text x="276" y="182" font-family="Georgia, serif" font-weight="900" font-size="52" fill="#f4efe6">Torra Artesanal</text>
+  <text x="276" y="224" font-family="Georgia, serif" font-weight="700" font-size="28" fill="none" stroke="#f2a922" stroke-width="1.5">ORIGEM ÚNICA — MINAS GERAIS</text>
+  <rect x="276" y="250" width="144" height="32" rx="16" fill="#d95d39"/>
+  <!-- Bottom brand system cards -->
+  <rect x="242" y="330" width="156" height="162" rx="14" fill="#d95d39"/>
+  <text x="266" y="418" font-family="Georgia, serif" font-weight="900" font-size="54" fill="#f4efe6">Aa</text>
+  <text x="266" y="460" font-family="sans-serif" font-size="12" fill="#f4efe6">Fraunces Display</text>
+  <rect x="416" y="330" width="156" height="162" rx="14" fill="#f2a922"/>
+  <circle cx="494" cy="396" r="34" fill="#141414"/>
+  <circle cx="494" cy="396" r="14" fill="#f4efe6"/>
+  <text x="444" y="462" font-family="sans-serif" font-weight="700" font-size="12" fill="#141414">Selo de Origem</text>
+  <rect x="590" y="330" width="154" height="162" rx="14" fill="#ffffff" stroke="#141414" stroke-width="2"/>
+  <rect x="614" y="356" width="32" height="110" rx="6" fill="#2d4233"/>
+  <rect x="652" y="356" width="32" height="110" rx="6" fill="#d95d39"/>
+  <rect x="690" y="356" width="32" height="110" rx="6" fill="#f2a922"/>
+</svg>

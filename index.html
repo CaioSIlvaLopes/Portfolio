@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio editorial de Caio Silva Lopes — Desenvolvedor Full-Stack, criador de sistemas web, automações com IA e interfaces editoriais.">
+  <title>Caio Silva Lopes — Portfólio Editorial</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <!-- Header Sticky (Tema Escuro — Verde-musgo) -->
+  <header class="site-header site-header--dark" data-header>
+    <div class="container site-header__inner">
+      <a class="site-header__brand" href="index.html">
+        <span class="site-header__brand-mark" aria-hidden="true">✦</span>
+        <span>Caio Lopes</span>
+      </a>
+
+      <button
+        class="site-header__toggle"
+        type="button"
+        aria-label="Abrir menu de navegação"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        data-nav-toggle
+      >
+        <span class="site-header__toggle-bar" aria-hidden="true"></span>
+        <span class="site-header__toggle-bar" aria-hidden="true"></span>
+        <span class="site-header__toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegação principal" data-nav>
+        <ul class="site-nav__list">
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="index.html">Início</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="sobre.html">Sobre</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="projetos.html">Projetos</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="contato.html">Contato</a>
+          </li>
+        </ul>
+        <a class="btn btn--primary btn--sm site-nav__cta" href="contato.html">Fale comigo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- Hero Editorial -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__container">
+        <div class="hero__headline-wrap reveal">
+          <h1 class="hero__title" id="hero-title">PORTFOLIO</h1>
+        </div>
+
+        <div class="hero__stage">
+          <!-- Texto PORTFOLIO repetido em contorno (assinatura visual) -->
+          <div class="hero__outline-stack" aria-hidden="true">
+            <span class="outline-text hero__outline-line">PORTFOLIO</span>
+            <span class="outline-text hero__outline-line">PORTFOLIO</span>
+            <span class="outline-text hero__outline-line">PORTFOLIO</span>
+          </div>
+
+          <!-- Moldura Terracota com Retrato -->
+          <div class="hero__portrait-col reveal reveal--left">
+            <span class="sparkle sparkle--lg hero__sparkle-top" aria-hidden="true">✦</span>
+            <span class="sparkle sparkle--sm sparkle--delayed hero__sparkle-top-small" aria-hidden="true">✦</span>
+
+            <div class="hero__portrait-frame">
+              <img
+                class="hero__portrait-img"
+                src="assets/img/perfil-hero.svg"
+                alt="Retrato editorial de Caio Silva Lopes em moldura terracota"
+                width="600"
+                height="720"
+              >
+              <span class="sparkle sparkle--md sparkle--delayed hero__sparkle-bottom" aria-hidden="true">✦</span>
+            </div>
+
+            <div class="hero__bio-box">
+              <p>
+                Desenvolvedor Full-Stack, criador de sistemas web, automações com IA e interfaces editoriais.
+                Unindo código limpo, performance e design estratégico para negócios digitais.
+              </p>
+            </div>
+          </div>
+
+          <!-- Coluna Lateral Editorial (Canais + Ações) -->
+          <div class="hero__aside reveal reveal--right">
+            <div class="hero__social-card">
+              <p class="hero__social-label">Conecte-se</p>
+              <ul class="hero__social-list">
+                <li>
+                  <a class="hero__social-link" href="https://github.com/CaioSIlvaLopes" target="_blank" rel="noopener noreferrer">
+                    <span class="hero__social-prefix">GH:</span>
+                    <span>github.com/CaioSIlvaLopes</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="hero__social-link" href="[COLAR_SEU_LINKEDIN_AQUI]" target="_blank" rel="noopener noreferrer">
+                    <span class="hero__social-prefix">LI:</span>
+                    <span>[COLAR_SEU_LINKEDIN_AQUI]</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="hero__social-link" href="mailto:tentaclad777@gmail.com">
+                    <span class="hero__social-prefix">EM:</span>
+                    <span>tentaclad777@gmail.com</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="hero__quick-actions">
+              <a class="btn btn--primary" href="projetos.html">Ver trabalhos</a>
+              <a class="btn btn--outline-light" href="sobre.html">Qualificações</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Selo Circular Central Sobreposto -->
+      <a class="hero__scroll-badge" href="#destaques" aria-label="Explorar destaques recentes">
+        <span>Explorar</span>
+        <span class="hero__scroll-arrow" aria-hidden="true">↓</span>
+      </a>
+    </section>
+
+    <!-- Seção de Destaques Recentes (1 Projeto, 1 Template, 1 Design) -->
+    <section class="highlights" id="destaques" aria-labelledby="destaques-titulo">
+      <div class="container">
+        <div class="section-heading section-heading--split reveal">
+          <div>
+            <p class="section-heading__eyebrow">
+              <span class="sparkle sparkle--terracotta sparkle--sm sparkle--static" aria-hidden="true">✦</span>
+              <span>Seleção Curada</span>
+            </p>
+            <h2 class="section-heading__title" id="destaques-titulo">Destaques Recentes</h2>
+            <p class="section-heading__subtitle">
+              Uma amostra multidisciplinar unindo desenvolvimento full-stack, templates modulares e direção de arte digital.
+            </p>
+          </div>
+          <a class="btn btn--outline" href="projetos.html">Explorar galeria completa →</a>
+        </div>
+
+        <div class="highlights__grid">
+          <!-- Card 1: Projeto (Deskify) -->
+          <article class="work-card reveal">
+            <div class="work-card__media">
+              <span class="tag tag--forest work-card__badge">Projeto</span>
+              <img
+                class="work-card__image"
+                src="assets/img/projeto-finpulse.svg"
+                alt="Interface da plataforma Deskify para helpdesk e gestão de TI"
+                width="800"
+                height="540"
+                loading="lazy"
+              >
+            </div>
+            <div class="work-card__body">
+              <div class="work-card__meta">
+                <span>Helpdesk &amp; IA</span>
+                <span>2026</span>
+              </div>
+              <h3 class="work-card__title">Deskify — Plataforma Helpdesk &amp; Gestão de TI</h3>
+              <p class="work-card__excerpt">
+                Sistema multi-tenant de chamados e ativos de TI em Django e PostgreSQL, rodando em VPS Linux com automação de abertura de tickets por voz via WhatsApp.
+              </p>
+              <div class="work-card__tags">
+                <span class="tag tag--outline">Django</span>
+                <span class="tag tag--outline">PostgreSQL</span>
+                <span class="tag tag--outline">Gemini AI</span>
+              </div>
+              <div class="work-card__footer">
+                <a class="work-card__action" href="projetos.html?filtro=projeto&amp;item=deskify">
+                  <span>Ver no portfólio</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Template (MS CREW) -->
+          <article class="work-card reveal reveal--delay-1">
+            <div class="work-card__media">
+              <span class="tag tag--mustard work-card__badge">Template</span>
+              <img
+                class="work-card__image"
+                src="assets/img/template-magkit.svg"
+                alt="Layout institucional modular do site MS CREW"
+                width="800"
+                height="540"
+                loading="lazy"
+              >
+            </div>
+            <div class="work-card__body">
+              <div class="work-card__meta">
+                <span>Site Institucional</span>
+                <span>2026</span>
+              </div>
+              <h3 class="work-card__title">MS CREW — Site Institucional Marítimo</h3>
+              <p class="work-card__excerpt">
+                Redesign completo e template modular em HTML/CSS/JS (BEM) para empresa de recrutamento marítimo, com formulário integrado ao Google Sheets.
+              </p>
+              <div class="work-card__tags">
+                <span class="tag tag--outline">HTML5</span>
+                <span class="tag tag--outline">CSS3 (BEM)</span>
+                <span class="tag tag--outline">Apps Script</span>
+              </div>
+              <div class="work-card__footer">
+                <a class="work-card__action" href="projetos.html?filtro=template&amp;item=ms-crew">
+                  <span>Ver no portfólio</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Design (WSA Creative) -->
+          <article class="work-card reveal reveal--delay-2">
+            <div class="work-card__media">
+              <span class="tag tag--terracotta work-card__badge">Design</span>
+              <img
+                class="work-card__image"
+                src="assets/img/design-cerrado.svg"
+                alt="Direção de arte, identidade visual e landing pages da WSA Creative"
+                width="800"
+                height="540"
+                loading="lazy"
+              >
+            </div>
+            <div class="work-card__body">
+              <div class="work-card__meta">
+                <span>Branding &amp; UI</span>
+                <span>2025</span>
+              </div>
+              <h3 class="work-card__title">WSA Creative — Identidade &amp; Landing Pages</h3>
+              <p class="work-card__excerpt">
+                Direção de arte, sistemas visuais em modo escuro e páginas de conversão desenvolvidas para clientes da agência WSA Creative.
+              </p>
+              <div class="work-card__tags">
+                <span class="tag tag--outline">UI Design</span>
+                <span class="tag tag--outline">Design Tokens</span>
+                <span class="tag tag--outline">Branding</span>
+              </div>
+              <div class="work-card__footer">
+                <a class="work-card__action" href="projetos.html?filtro=design&amp;item=wsa-creative">
+                  <span>Ver no portfólio</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faixa Editorial de Chamada para Ação -->
+    <section class="cta-band" aria-labelledby="cta-titulo">
+      <span class="outline-text cta-band__bg-text" aria-hidden="true">CONTATO</span>
+      <div class="container cta-band__inner reveal">
+        <div>
+          <p class="section-heading__eyebrow">
+            <span class="sparkle sparkle--sm sparkle--static" aria-hidden="true">✦</span>
+            <span>Disponível para projetos</span>
+          </p>
+          <h2 class="cta-band__title" id="cta-titulo">
+            Vamos tirar seu próximo produto digital do papel?
+          </h2>
+          <p class="cta-band__text">
+            Atuo no desenvolvimento de sistemas web full-stack, automações com IA, sites institucionais e interfaces focadas em resultado.
+          </p>
+        </div>
+
+        <div class="cta-band__actions">
+          <a class="btn btn--primary btn--lg" href="contato.html">Iniciar conversa</a>
+          <a class="btn btn--outline-light btn--lg" href="sobre.html">Ver qualificações</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Padronizado -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a class="site-footer__brand" href="index.html">
+            <span class="site-header__brand-mark" aria-hidden="true">✦</span>
+            <span>Caio Silva Lopes</span>
+          </a>
+          <p class="site-footer__tagline">
+            Desenvolvedor Full-Stack no Rio de Janeiro, criando sistemas web, automações com IA e interfaces editoriais de alta performance.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Navegação</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="index.html">Início</a></li>
+            <li><a class="site-footer__link" href="sobre.html">Sobre &amp; Qualificações</a></li>
+            <li><a class="site-footer__link" href="projetos.html">Projetos, Templates &amp; Designs</a></li>
+            <li><a class="site-footer__link" href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Canais Diretos</h2>
+          <ul class="site-footer__list">
+            <li>
+              <a class="site-footer__link" href="https://github.com/CaioSIlvaLopes" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </li>
+            <li>
+              <a class="site-footer__link" href="[COLAR_SEU_LINKEDIN_AQUI]" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </li>
+            <li>
+              <a class="site-footer__link" href="mailto:tentaclad777@gmail.com">tentaclad777@gmail.com</a>
+            </li>
+            <li>
+              <a class="site-footer__link" href="assets/docs/curriculo.pdf" download="Curriculo-Caio-Silva-Lopes.pdf">Baixar Currículo (PDF)</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© <span data-current-year>2026</span> Caio Silva Lopes — Rio de Janeiro, Brasil. Todos os direitos reservados.</p>
+        <p>Feito com HTML5 Semântico, CSS3 BEM e JavaScript Vanilla.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" role="img" aria-label="Preview do projeto FloraMap Botânica Urbana">
+  <rect width="800" height="540" fill="#141414"/>
+  <circle cx="660" cy="110" r="140" fill="#2d4233" opacity="0.6"/>
+  <circle cx="120" cy="460" r="120" fill="#d95d39" opacity="0.3"/>
+  <!-- Editorial app layout -->
+  <rect x="74" y="58" width="652" height="424" rx="18" fill="#f4efe6"/>
+  <rect x="74" y="58" width="652" height="62" rx="18" fill="#2d4233"/>
+  <rect x="74" y="102" width="652" height="18" fill="#2d4233"/>
+  <text x="108" y="96" font-family="Georgia, serif" font-weight="900" font-size="22" fill="#f4efe6">FloraMap</text>
+  <rect x="576" y="76" width="118" height="28" rx="14" fill="#f2a922"/>
+  <text x="602" y="95" font-family="sans-serif" font-weight="700" font-size="12" fill="#141414">Explorar</text>
+  <!-- Map canvas -->
+  <rect x="104" y="144" width="368" height="310" rx="12" fill="#e5dfd3"/>
+  <path d="M104 240 Q240 210 320 290 T472 260" fill="none" stroke="#ffffff" stroke-width="14"/>
+  <path d="M210 144 Q240 280 185 454" fill="none" stroke="#ffffff" stroke-width="10"/>
+  <path d="M350 144 L390 454" fill="none" stroke="#2d4233" stroke-width="3" stroke-dasharray="8 6" opacity="0.45"/>
+  <!-- Pins -->
+  <circle cx="222" cy="242" r="16" fill="#d95d39"/>
+  <circle cx="222" cy="242" r="6" fill="#f4efe6"/>
+  <circle cx="348" cy="316" r="18" fill="#2d4233"/>
+  <circle cx="348" cy="316" r="7" fill="#f2a922"/>
+  <circle cx="288" cy="194" r="13" fill="#f2a922"/>
+  <!-- Info Panel -->
+  <rect x="494" y="144" width="200" height="310" rx="12" fill="#ffffff"/>
+  <rect x="512" y="162" width="164" height="118" rx="8" fill="#2d4233"/>
+  <path d="M594 264 C562 246 562 204 594 178 C626 204 626 246 594 264 Z" fill="#f2a922"/>
+  <line x1="594" y1="186" x2="594" y2="266" stroke="#2d4233" stroke-width="3"/>
+  <text x="512" y="308" font-family="Georgia, serif" font-weight="700" font-size="18" fill="#141414">Ipê-Amarelo</text>
+  <text x="512" y="330" font-family="sans-serif" font-size="12" fill="#5a5a55">Handroanthus albus</text>
+  <rect x="512" y="348" width="74" height="24" rx="12" fill="#2d4233"/>
+  <text x="528" y="364" font-family="sans-serif" font-size="11" fill="#f4efe6">Nativa</text>
+  <rect x="594" y="348" width="82" height="24" rx="12" fill="#f4efe6"/>
+  <text x="610" y="364" font-family="sans-serif" font-size="11" fill="#141414">142 pts</text>
+  <rect x="512" y="394" width="164" height="40" rx="20" fill="#d95d39"/>
+  <text x="546" y="419" font-family="sans-serif" font-weight="700" font-size="12" fill="#ffffff">Ver espécie →</text>
+</svg>

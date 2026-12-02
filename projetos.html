@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Galeria filtrável de projetos full-stack, templates web, automações com IA e designs desenvolvidos por Caio Silva Lopes.">
+  <title>Projetos, Templates &amp; Designs — Caio Silva Lopes</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <!-- Header Sticky (Tema Escuro — Verde-musgo) -->
+  <header class="site-header site-header--dark" data-header>
+    <div class="container site-header__inner">
+      <a class="site-header__brand" href="index.html">
+        <span class="site-header__brand-mark" aria-hidden="true">✦</span>
+        <span>Caio Lopes</span>
+      </a>
+
+      <button
+        class="site-header__toggle"
+        type="button"
+        aria-label="Abrir menu de navegação"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        data-nav-toggle
+      >
+        <span class="site-header__toggle-bar" aria-hidden="true"></span>
+        <span class="site-header__toggle-bar" aria-hidden="true"></span>
+        <span class="site-header__toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegação principal" data-nav>
+        <ul class="site-nav__list">
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="index.html">Início</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="sobre.html">Sobre</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="projetos.html">Projetos</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="contato.html">Contato</a>
+          </li>
+        </ul>
+        <a class="btn btn--primary btn--sm site-nav__cta" href="contato.html">Fale comigo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- Banner Editorial da Página -->
+    <section class="page-banner" aria-labelledby="projetos-titulo">
+      <div class="page-banner__outline" aria-hidden="true">
+        <span class="outline-text outline-text--subtle page-banner__outline-line">PROJETOS</span>
+        <span class="outline-text outline-text--subtle page-banner__outline-line">DESIGNS</span>
+      </div>
+
+      <div class="container page-banner__inner reveal">
+        <p class="page-banner__eyebrow">
+          <span class="sparkle sparkle--sm sparkle--static" aria-hidden="true">✦</span>
+          <span>Arquivo Curado</span>
+        </p>
+        <h1 class="page-banner__title" id="projetos-titulo">Projetos, Templates &amp; Designs</h1>
+        <p class="page-banner__lead">
+          Explore sistemas web full-stack, automações com IA, templates modulares e soluções visuais desenvolvidas por Caio Silva Lopes. Clique em qualquer card para ver os detalhes.
+        </p>
+      </div>
+    </section>
+
+    <!-- Galeria Filtrável -->
+    <section class="gallery-section" aria-label="Galeria de trabalhos">
+      <div class="container">
+        <div class="filter-bar reveal" role="region" aria-label="Filtros de categoria">
+          <div class="filter-bar__group">
+            <button class="filter-bar__btn filter-bar__btn--active" type="button" data-filter="todos" aria-pressed="true">
+              Todos
+            </button>
+            <button class="filter-bar__btn" type="button" data-filter="projeto" aria-pressed="false">
+              Projetos
+            </button>
+            <button class="filter-bar__btn" type="button" data-filter="template" aria-pressed="false">
+              Templates
+            </button>
+            <button class="filter-bar__btn" type="button" data-filter="design" aria-pressed="false">
+              Designs
+            </button>
+          </div>
+          <p class="filter-bar__count" aria-live="polite" data-filter-count>
+            Exibindo 6 de 6 trabalhos
+          </p>
+        </div>
+
+        <div class="gallery-section__grid" data-projects-grid>
+          <!-- Item 1: Projeto (Deskify) -->
+          <article
+            class="work-card work-card--interactive reveal"
+            data-category="projeto"
+            data-project-id="deskify"
+            tabindex="0"
+            role="button"
+            aria-label="Abrir detalhes de Deskify — Plataforma Helpdesk e Gestão de TI"
+          >
+            <div class="work-card__media">
+              <span class="tag tag--forest work-card__badge">Projeto</span>
+              <img
+                class="work-card__image"
+                src="assets/img/projeto-finpulse.svg"
+                alt="Interface da plataforma Deskify para helpdesk, ativos de TI e automação via WhatsApp"
+                width="800"
+                height="540"
+                loading="lazy"
+              >
+            </div>
+            <div class="work-card__body">
+              <div class="work-card__meta">
+                <span>Helpdesk &amp; IA</span>
+                <span>2026</span>
+              </div>
+              <h2 class="work-card__title">Deskify — Plataforma Helpdesk &amp; Gestão de TI</h2>
+              <p class="work-card__excerpt">
+                Sistema multi-tenant de chamados e ativos de TI em Django e PostgreSQL, rodando em VPS Linux com automação de abertura de tickets por voz via WhatsApp.
+              </p>
+              <div class="work-card__tags">
+                <span class="tag tag--outline">Django</span>
+                <span class="tag tag--outline">PostgreSQL</span>
+                <span class="tag tag--outline">Evolution API</span>
+                <span class="tag tag--outline">Gemini AI</span>
+              </div>
+              <div class="work-card__footer">
+                <span class="work-card__action">
+                  <span>Ver detalhes</span>
+                  <span aria-hidden="true">→</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 2: Projeto (Date & Mate) -->
+          <article
+            class="work-card work-card--interactive reveal reveal--delay-1"
+            data-category="projeto"
+            data-project-id="date-and-mate"
+            tabindex="0"
+            role="button"
+            aria-label="Abrir detalhes de Date &amp; Mate — App de Descoberta Social"
+          >
+            <div class="work-card__media">
+              <span class="tag tag--forest work-card__badge">Projeto</span>
+              <img
+                class="work-card__image"
+                src="assets/img/projeto-floramap.svg"
+                alt="Interface do aplicativo Date &amp; Mate com mapas OpenStreetMap e feed visual"
+                width="800"
+                height="540"
+                loading="lazy"
+              >
+            </div>
+            <div class="work-card__body">
+              <div class="work-card__meta">
+                <span>App Cross-Platform</span>
+                <span>2026</span>
+              </div>
+              <h2 class="work-card__title">Date &amp; Mate — App de Descoberta Social</h2>
+              <p class="work-card__excerpt">
+                Aplicativo cross-platform em React Native e Expo com mapas interativos, busca de locais via OpenStreetMap e feed visual estilo masonry.
+              </p>
+              <div class="work-card__tags">
+                <span class="tag tag--outline">React Native</span>
+                <span class="tag tag--outline">Expo</span>
+                <span class="tag tag--outline">OpenStreetMap</span>
+                <span class="tag tag--outline">UI/UX</span>
+              </div>
+              <div class="work-card__footer">
+                <span class="work-card__action">
+                  <span>Ver detalhes</span>
+                  <span aria-hidden="true">→</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 3: Template (MS CREW) -->
+          <article
+            class="work-card work-card--interactive reveal reveal--delay-2"
+            data-category="template"
+            data-project-id="ms-crew"
+            tabindex="0"
+            role="button"
+            aria-label="Abrir detalhes de MS CREW — Site Institucional Marítimo"
+          >
+            <div class="work-card__media">
+              <span class="tag tag--mustard work-card__badge">Template</span>
+              <img
+                class="work-card__image"
+                src="assets/img/template-magkit.svg"
+                alt="Redesign modular e template institucional do site MS CREW"
+                width="800"
+                height="540"
+                loading="lazy"
+              >
+            </div>
+            <div class="work-card__body">
+              <div class="work-card__meta">
+                <span>Site Institucional</span>
+                <span>2026</span>
+              </div>
+              <h2 class="work-card__title">MS CREW — Site Institucional Marítimo</h2>
+              <p class="work-card__excerpt">
+                Redesign completo e template modular em HTML/CSS/JS (BEM) para empresa de recrutamento marítimo, com formulário integrado ao Google Sheets.
+              </p>
+              <div class="work-card__tags">
+                <span class="tag tag--outline">HTML5</span>
+                <span class="tag tag--outline">CSS3 (BEM)</span>
+                <span class="tag tag--outline">JavaScript</span>
+                <span class="tag tag--outline">Apps Script</span>
+              </div>
+              <div class="work-card__footer">
+                <span class="work-card__action">
+                  <span>Ver detalhes</span>
+                  <span aria-hidden="true">→</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 4: Template (Otimizador de Mídia Web) -->
+          <article
+            class="work-card work-card--interactive reveal"
+            data-category="template"
+            data-project-id="otimizador-midia"
+            tabindex="0"
+            role="button"
+            aria-label="Abrir detalhes de Otimizador de Mídia Web"
+          >
+            <div class="work-card__media">
+              <span class="tag tag--mustard work-card__badge">Template</span>
+              <img
+                class="work-card__image"
+                src="assets/img/template-launchgrid.svg"
+                alt="Interface web da ferramenta Otimizador de Mídia para imagens e vídeos MP4"
+                width="800"
+                height="540"
+                loading="lazy"
+              >
+            </div>
+            <div class="work-card__body">
+              <div class="work-card__meta">
+                <span>Ferramenta Web</span>
+                <span>2025</span>
+              </div>
+              <h2 class="work-card__title">Otimizador de Mídia Web</h2>
+              <p class="work-card__excerpt">
+                Ferramenta browser-based publicada no GitHub Pages para compressão de imagens, conversão de formatos (incluindo JFIF) e compressão de vídeos MP4.
+              </p>
+              <div class="work-card__tags">
+                <span class="tag tag--outline">HTML5</span>
+                <span class="tag tag--outline">CSS3</span>
+                <span class="tag tag--outline">JavaScript ES6+</span>
+                <span class="tag tag--outline">GitHub Pages</span>
+              </div>
+              <div class="work-card__footer">
+                <span class="work-card__action">
+                  <span>Ver detalhes</span>
+                  <span aria-hidden="true">→</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 5: Design (WSA Creative) -->
+          <article
+            class="work-card work-card--interactive reveal reveal--delay-1"
+            data-category="design"
+            data-project-id="wsa-creative"
+            tabindex="0"
+            role="button"
+            aria-label="Abrir detalhes de WSA Creative — Identidade e Landing Pages"
+          >
+            <div class="work-card__media">
+              <span class="tag tag--terracotta work-card__badge">Design</span>
+              <img
+                class="work-card__image"
+                src="assets/img/design-cerrado.svg"
+                alt="Identidade visual, direção de arte e landing pages da agência WSA Creative"
+                width="800"
+                height="540"
+                loading="lazy"
+              >
+            </div>
+            <div class="work-card__body">
+              <div class="work-card__meta">
+                <span>Branding &amp; Conversão</span>
+                <span>2025</span>
+              </div>
+              <h2 class="work-card__title">WSA Creative — Identidade &amp; Landing Pages</h2>
+              <p class="work-card__excerpt">
+                Direção de arte, sistemas visuais em modo escuro e páginas de conversão desenvolvidas para clientes da agência WSA Creative.
+              </p>
+              <div class="work-card__tags">
+                <span class="tag tag--outline">UI Design</span>
+                <span class="tag tag--outline">Design Tokens</span>
+                <span class="tag tag--outline">Landing Pages</span>
+                <span class="tag tag--outline">Branding</span>
+              </div>
+              <div class="work-card__footer">
+                <span class="work-card__action">
+                  <span>Ver detalhes</span>
+                  <span aria-hidden="true">→</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 6: Design (Análise de Dados & Visualização Interativa) -->
+          <article
+            class="work-card work-card--interactive reveal reveal--delay-2"
+            data-category="design"
+            data-project-id="analise-dados-brasil"
+            tabindex="0"
+            role="button"
+            aria-label="Abrir detalhes de Análise de Dados e Visualização Interativa (Brasil)"
+          >
+            <div class="work-card__media">
+              <span class="tag tag--terracotta work-card__badge">Design</span>
+              <img
+                class="work-card__image"
+                src="assets/img/design-aura-uikit.svg"
+                alt="Dashboards e visualizações interativas de dados em Python, Streamlit e Plotly"
+                width="800"
+                height="540"
+                loading="lazy"
+              >
+            </div>
+            <div class="work-card__body">
+              <div class="work-card__meta">
+                <span>Data Viz &amp; Storytelling</span>
+                <span>2025</span>
+              </div>
+              <h2 class="work-card__title">Análise de Dados &amp; Visualização Interativa (Brasil)</h2>
+              <p class="work-card__excerpt">
+                Dashboards e artigos interativos de análise exploratória com Python, Streamlit, Plotly e página de apresentação responsiva.
+              </p>
+              <div class="work-card__tags">
+                <span class="tag tag--outline">Python</span>
+                <span class="tag tag--outline">Streamlit</span>
+                <span class="tag tag--outline">Plotly</span>
+                <span class="tag tag--outline">Data Viz</span>
+              </div>
+              <div class="work-card__footer">
+                <span class="work-card__action">
+                  <span>Ver detalhes</span>
+                  <span aria-hidden="true">→</span>
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal de Detalhes Acessível -->
+  <div
+    class="modal"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    aria-describedby="modal-description"
+    aria-hidden="true"
+    data-modal
+  >
+    <div class="modal__backdrop" data-modal-close></div>
+
+    <div class="modal__dialog" role="document">
+      <button
+        class="modal__close"
+        type="button"
+        aria-label="Fechar detalhes do projeto"
+        data-modal-close
+      >
+        <span aria-hidden="true">×</span>
+      </button>
+
+      <div class="modal__media">
+        <img class="modal__image" src="assets/img/projeto-finpulse.svg" alt="Prévia do projeto selecionado" data-modal-image>
+      </div>
+
+      <div class="modal__content">
+        <div class="modal__header">
+          <div class="modal__meta">
+            <span class="tag" data-modal-category>Projeto</span>
+            <span class="modal__year" data-modal-year>2026</span>
+          </div>
+          <h2 class="modal__title" id="modal-title" data-modal-title>Título do Projeto</h2>
+        </div>
+
+        <p class="modal__description" id="modal-description" data-modal-description>
+          Descrição completa do projeto selecionado.
+        </p>
+
+        <div class="modal__highlights">
+          <h3 class="modal__highlights-title">Destaques &amp; Entregas</h3>
+          <ul class="modal__highlights-list" data-modal-highlights></ul>
+        </div>
+
+        <div>
+          <h3 class="modal__highlights-title">Stack &amp; Ferramentas</h3>
+          <div class="modal__stack" data-modal-stack></div>
+        </div>
+
+        <div class="modal__actions">
+          <a
+            class="btn btn--primary"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-modal-demo
+          >
+            Ver Demo ↗
+          </a>
+          <a
+            class="btn btn--dark"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-modal-code
+          >
+            Código / Detalhes
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Padronizado -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a class="site-footer__brand" href="index.html">
+            <span class="site-header__brand-mark" aria-hidden="true">✦</span>
+            <span>Caio Silva Lopes</span>
+          </a>
+          <p class="site-footer__tagline">
+            Desenvolvedor Full-Stack no Rio de Janeiro, criando sistemas web, automações com IA e interfaces editoriais de alta performance.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Navegação</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="index.html">Início</a></li>
+            <li><a class="site-footer__link" href="sobre.html">Sobre &amp; Qualificações</a></li>
+            <li><a class="site-footer__link" href="projetos.html">Projetos, Templates &amp; Designs</a></li>
+            <li><a class="site-footer__link" href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Canais Diretos</h2>
+          <ul class="site-footer__list">
+            <li>
+              <a class="site-footer__link" href="https://github.com/CaioSIlvaLopes" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </li>
+            <li>
+              <a class="site-footer__link" href="[COLAR_SEU_LINKEDIN_AQUI]" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </li>
+            <li>
+              <a class="site-footer__link" href="mailto:[COLAR_SEU_EMAIL_AQUI]">[COLAR_SEU_EMAIL_AQUI]</a>
+            </li>
+            <li>
+              <a class="site-footer__link" href="assets/docs/curriculo.pdf" download="Curriculo-Caio-Silva-Lopes.pdf">Baixar Currículo (PDF)</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© <span data-current-year>2026</span> Caio Silva Lopes — Rio de Janeiro, Brasil. Todos os direitos reservados.</p>
+        <p>Feito com HTML5 Semântico, CSS3 BEM e JavaScript Vanilla.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/projetos.js" defer></script>
+</body>
+</html>
